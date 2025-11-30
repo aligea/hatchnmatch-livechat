@@ -1,0 +1,38 @@
+{
+  "name": "cls",
+  "version": "1.0.0",
+  "keywords": [
+    "util",
+    "functional",
+    "server",
+    "client",
+    "browser"
+  ],
+  "author": "ali",
+  "contributors": [],
+  "dependencies": {
+    "body-parser": "^1.16.0",
+    "dateformat": "^2.0.0",
+    "express": "^4.14.1",
+    "gulp-live-server": "0.0.30",
+    "lowdb": "^0.15.4",
+    "mysql": "^2.13.0",
+    "socket.io": "^1.7.2",
+    "ws": "^1.1.1"
+  },
+  "description": "Untuk keperluan real time communication Hatch Market",
+  "main": "main.js",
+  "devDependencies": {
+    "gulp": "^3.9.1",
+    "gulp-autoprefixer": "^3.1.1",
+    "gulp-jshint": "^2.0.4",
+    "gulp-livereload": "^3.8.1",
+    "gulp-nodemon": "^2.2.1",
+    "gulp-ruby-sass": "^2.1.1",
+    "jshint": "^2.9.4"
+  },
+  "scripts": {
+    "test": "main.js"
+  },
+  "license": "ISC"
+}

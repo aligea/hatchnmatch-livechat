@@ -1,0 +1,13 @@
+{
+    "id": 0,
+    "name": "Event - 1",
+    "startOn": "2017-02-20 22:00:00",
+    "startRegister": "2017-02-03 00:00:00",
+    "endRegister": "2017-02-22 19:00:00",
+    "registerFee": 20,
+    "maxPlayer": 100,
+    "totalRegistered": 200,
+    "description": "Event kali ini berhadiah 1 gram emas antam. Hadiah akan di kirim ke pemenang tanpa di pungut biaya pengiriman.",
+    "bid": 200,
+    "startPrice": 10000
+}
